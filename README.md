@@ -25,6 +25,7 @@ The handful of LinkedIn MCP servers that actually exist. Most are alpha; choose 
 
 | Project | Maintainer | Type | Notes |
 |---|---|---|---|
+| [Lead Scorer MCP](https://lead-scorer.com/docs/mcp)                                       | NYMPHAR.AI                     | Commercial, hosted MCP   | Review LinkedIn posts and comments, draft replies for review, and schedule approved LinkedIn posts from a connected workspace. Uses Streamable HTTP with OAuth 2.1. Standard MCP access is available on the free Lead Scorer plan.                           |
 | [Zevari](https://zevari.ai) | [Zevari AI](https://zevari.ai) | Commercial, hosted MCP | Read + write. The SDR harness for your AI: an AI Sales Director that picks your plays from your own numbers, outbound playbooks, automations, and a LinkedIn and email sending engine with approvals and safety limits. Used in every workflow in this list. |
 | [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) | Daniel Sticker | Open source, self-hosted | Read-only profile/post lookup. README is honest about ToS risk — read it before using on a real account. |
 | [adhikasp/mcp-linkedin](https://github.com/adhikasp/mcp-linkedin) | Adhika Setya Pramudita | Open source, self-hosted | Lightweight feed/jobs reader via unofficial LinkedIn API. Alpha. |
