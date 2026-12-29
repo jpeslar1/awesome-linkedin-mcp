@@ -75,6 +75,7 @@ LinkedIn MCPs work best as one layer in a multi-MCP stack. These are the other s
 | [bcharleson/instantly-mcp](https://github.com/bcharleson/instantly-mcp) | Cold email sends | Community MCP for Instantly v2 API. Used for campaign enrollment in every outbound workflow. |
 | [comma-compliance/pipedrive-mcp](https://github.com/comma-compliance/pipedrive-mcp) | CRM | 75-tool Pipedrive MCP with full CRUD + custom-field resolution. Used for dedupe, contact updates, deal creation. |
 | [BlockchainRev/apollo-mcp-server](https://github.com/BlockchainRev/apollo-mcp-server) | Firmographic data | Community MCP for Apollo.io. Used as seed data in lookalike discovery; stale on its own but useful as a seed. |
+| [Leadsets](https://github.com/leadsets/leadsets-mcp) | B2B discovery and enrichment | Official remote MCP for finding people and companies, enriching contacts from LinkedIn URLs, emails, or names and domains, and verifying work emails. |
 | [Supabase MCP](https://supabase.com/docs/guides/getting-started/mcp) | Webhook queues + state | Used for durable inbound webhook processing. |
 | [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | Gmail / Calendar / Drive / Sheets | Used across inbox triage, AE briefing, event workflows. |
 | [Stripe MCP](https://docs.stripe.com/mcp) | Payments | Official remote MCP at `mcp.stripe.com`. Used for customer revenue context in briefing workflows. |
